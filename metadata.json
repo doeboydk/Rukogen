@@ -1,0 +1,6 @@
+{
+  "name": "Ruko Key CAD Generator",
+  "description": "Generate parametric OpenSCAD code for Ruko 500, 600, and 1200 key systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
